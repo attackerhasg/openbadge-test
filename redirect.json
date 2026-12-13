@@ -1,0 +1,15 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://attackerhasg.github.io/openbadge-test/redirect.json",
+  "recipient": {
+    "type": "email",
+    "hashed": false,
+    "identity": "ssrf-test@example.com"
+  },
+  "badge": "https://attackerhasg.github.io/openbadge-test/badgeclass.json",
+  "issuedOn": "2026-12-14",
+  "verification": {
+    "type": "hosted"
+  }
+}
