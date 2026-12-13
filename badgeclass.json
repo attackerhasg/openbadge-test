@@ -1,0 +1,18 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://attackerhasg.github.io/openbadge-test/badgeclass.json",
+  "name": "SSRF Test Badge",
+  "description": "Test badge for OpenBadge validation",
+  "image": "https://via.placeholder.com/300",
+  "criteria": {
+    "id": "https://example.com/test-criteria"
+  },
+  "issuer": {
+    "id": "https://example.com/test-issuer",
+    "type": "Issuer",
+    "name": "Test Issuer",
+    "url": "https://example.com/test-issuer",
+    "email": "test@example.com"
+  }
+}
